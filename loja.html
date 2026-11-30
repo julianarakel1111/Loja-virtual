@@ -1,0 +1,108 @@
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Loja Virtual</title>
+</head>
+
+<body>
+    <header>
+        <div class="menu">
+            <div class="logo">
+                <img src="images/Logo da Loja.png" alt="Logo da Loja">
+            </div>
+
+            <div class="pesquisa">
+                <input type="text" class="search-txt" placeholder="Pesquisar produtos">
+                <button type="submit" class="barra_p" title="Buscar">
+                    <svg xmlns="http://w3.org" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#555"
+                        stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                        <circle cx="11" cy="11" r="8"></circle>
+                        <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+                    </svg>
+
+                </button>
+            </div>
+
+            <div class="navegacao">
+                <a href="#">Menu</a>
+                <a href="#">Carrinho</a>
+                <a href="#">Perfil</a>
+                <a href="#" class="btn-auth">Entrar</a>
+                <a href="#" class="btn-auth">Cadastrar</a>
+            </div>
+
+        </div>
+    </header>
+    <main>
+        <div class="painel1">
+            <img src="images/painel.png" alt="Painel ilustrativo">
+        </div>
+        <section class="vitrine">
+            <h2 class="destaques">Destaques da Loja</h2>
+
+            <div class="carrossel-container">
+                <button type="button" class="seta-carrossel esquerda" onclick="rolarCarrossel(-1)">&#10094;</button>
+                
+                <div class="grade-produtos" id="carrossel">
+                    <div class="grade-produtos">
+                        <div class="card_produto">
+                            <img src="images/produto1.png" alt="Produto 1">
+                            <h3>Fone Bluetooth Sem Fio</h3>
+                            <p class="preco">R$ 89,90</p>
+                            <button>Adicionar ao Carrinho</button>
+                        </div>
+
+                        <div class="card_produto">
+                            <img src="images/produto2.png" alt="Produto 2">
+                            <h3>Relógio Smart Esportivo</h3>
+                            <p class="preco">R$ 149,90</p>
+                            <button>Adicionar ao Carrinho</button>
+                        </div>
+
+                        <div class="card_produto">
+                            <img src="images/produto3.png" alt="Produto 3">
+                            <h3>Garrafa Térmica Inox</h3>
+                            <p class="preco">R$ 45,00</p>
+                            <button>Adicionar ao Carrinho</button>
+                        </div>
+
+                        <div class="card_produto">
+                            <img src="images/produto4.png" alt="Produto 4">
+                            <h3>Luminária LED de Mesa</h3>
+                            <p class="preco">R$ 59,90</p>
+                            <button>Adicionar ao Carrinho</button>
+                        </div>
+
+                        <div class="card_produto">
+                            <img src="images/produto4.png" alt="Produto 4">
+                            <h3>Calça Boca de cino</h3>
+                            <p class="preco">R$ 85,90</p>
+                            <button>Adicionar ao Carrinho</button>
+                        </div>
+                    <button class="seta-carrossel direita" onclick="rolarCarrossel(1)">&#10095;</button>
+                    </div>
+        </section>
+
+    </main>
+
+    <footer>
+        <div class="footer_info">
+            <p>Suporte: suporte.beeachadinhos@gmail.com</p>
+            <p>Natal, Rio grande do norte.</p>
+            <a href="https://instagram.com" target="_blank" class="link-insta">
+                <svg xmlns="http://w3.org" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                    stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
+                    <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+                    <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
+                </svg>
+                <span>Instagram</span>
+            </a>
+        </div>
+    </footer>
+</body>
+
+</html>

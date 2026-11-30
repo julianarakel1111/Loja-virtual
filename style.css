@@ -1,0 +1,229 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+
+}
+
+header {
+    background: black;
+    width: 100%;
+    height: 100px;
+    color: #ebeb09;
+    padding: 0 30px;   
+}
+
+header a {
+    color: #ebeb09;
+    text-decoration: none;
+}
+
+.menu {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-direction: row;
+    height: 100%;
+    gap: 16px;
+    margin: 0 auto;
+}
+    /*flex-direction: row;
+    margin: 25px;*/
+
+.logo {
+    display: flex;
+    gap: 20px;
+    width: 200px;
+    height: 100px;
+    white-space: nowrap;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+.logo, .navegacao {
+    flex: 1;
+}
+
+.navegacao {
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    gap: 18px;
+}
+
+.navegacao a {
+    font-weight: 500;
+    white-space: nowrap;
+}
+
+.navegacao a:hover {
+    text-decoration: underline;
+}
+
+.navegacao a.btn-auth {
+    border: 2px solid #ebeb09;
+    padding: 6px 14px;
+    border-radius: 20px; /* Deixa as bordas arredondadas, combinando com a barra de pesquisa */
+    transition: all 0.3s ease;
+}
+
+.navegacao a.btn-auth:hover {
+    background-color: #ebeb09;
+    color: black;
+    text-decoration: none; /* Remove o sublinhado padrão dos outros links */
+}
+
+.pesquisa {
+    display: flex;
+    align-items: center;
+    background: white;
+    border-radius: 20px;
+    padding: 4px 14px;
+    width: 100%;
+    max-width: 450px;
+    height: 40px;
+}
+
+.search-txt {
+    width: 100%;
+    border: none;
+    outline: none;
+    font-size: 14px;
+    padding-right: 8px;
+}
+
+.barra_p {
+    background: none;
+    border: none;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+body {
+    width: 100%;
+    min-height: 100vh;
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+    background-color: #f4f4f4;
+}
+
+main {
+    width: 100%;
+    margin: 0;
+    flex: 1;
+}
+.painel1 {
+    width: 100%;
+    margin: 1px 0 0 0;
+}
+
+.painel1 img {
+    width: 100%;
+    height: 400px;
+    object-fit: cover;
+}
+
+.vitrine {
+    display: flex;
+    flex-direction: column; /* Coloca o título em cima e os cards embaixo */
+    align-items: center;
+    padding: 30px 20px;
+}
+
+.destaques {
+    text-align: center;
+    margin-bottom: 25px;
+    font-size: 28px;
+}
+
+.grade-produtos {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap; /* Faz os cards quebrarem linha em telas menores */
+    gap: 20px;
+    width: 100%;
+    max-width: 1450px;
+}
+
+.card_produto h3 {
+    color: white;
+    text-align: center;
+    font-size: 16px;
+}
+
+.card_produto {
+    width: 250px;
+    height: 360px;
+    background: black;
+    border: 3px solid #ebeb09;
+    border-radius: 10px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    padding: 20px;
+}
+
+.card_produto img {
+    width: 100%;
+    height: 160px;
+    object-fit: cover;
+    border-radius: 6px;
+}
+
+.card_produto .preco {
+    color: #ebeb09;
+    font-weight: bold;
+    font-size: 18px;
+}
+
+.card_produto button {
+    background-color: #ebeb09;
+    color: black;
+    border: none;
+    padding: 10px 16px;
+    border-radius: 20px;
+    font-weight: bold;
+    cursor: pointer;
+    width: 100%;
+    transition: opacity 0.3s ease;
+}
+
+.card_produto button:hover {
+    opacity: 0.85;
+}
+
+footer {
+    background: black;
+    width: 100%;
+    min-height: 20px;
+    padding: 15px 20px;
+    color: #ebeb09;
+    font-size: 16px;
+}
+
+.footer_info {
+    display: flex;
+    justify-content: space-between; /* Coloca um texto na esquerda e outro na direita */
+    align-items: center; /* Centraliza verticalmente */
+    max-width: 1200px; /* Mantém o conteúdo alinhado no centro em telas muito largas */
+    margin: 0 auto;
+    gap: 16px;
+}
+
+.link-insta {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    color: #ebeb09;
+    text-decoration: none;
+    font-weight: 500;
+}
+
+.link-insta:hover {
+    text-decoration: underline;
+}
