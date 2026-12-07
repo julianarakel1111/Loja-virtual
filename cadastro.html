@@ -1,0 +1,64 @@
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="cadastro.css">
+    <title>Cadastro</title>
+</head>
+<body>
+    <main>
+       <div class="pai">
+
+            <div class="imglogo">
+                <img src="images/Logo da Loja.png" alt="logo da loja">
+            </div>
+
+            <hr class="divisor">
+
+            <div class="filho">
+                <div class="titcadastro">
+                    <h1>CADASTRO</h1>
+                </div>
+
+                <div class="cadastro">
+                    <form action="/enviar" method="post">
+                        <label for="nome">Nome completo:</label>
+                        <input type="text" id="nome" name="nome" required>
+
+                        <label for="telefone">Telefone:</label>
+                        <input type="tel" id="telefone" name="telefone" placeholder="(84) 99999-9999" 
+                                pattern="\([0-9]{2}\) [0-9]{5}-[0-9]{4}"
+                                title="Digite no formato (84) 99999-9999" required>
+
+                        <label for="email">Email:</label>
+                        <input type="email" id="email" name="email" required>
+
+                        <label for="confirma-email">Confirme seu Email:</label>
+                        <input type="email" id="confirma-email" name="confirma_email" required>
+
+                        <label for="senha">Senha:</label>
+                        <input type="password" id="senha" name="senha" required>
+
+                        <label for="confirma-senha">Confirme sua Senha:</label>
+                        <input type="password" id="confirma-senha" name="confirma_senha" required>
+
+                        <div class="termos">
+                            <label class="checkbox-item">
+                                <input type="checkbox" name="compartilhar_dados" required>
+                                <span>Ao criar a conta, você concorda com o compartilhamento de seus dados, para um melhor atendimento.</span>
+                            </label>
+
+                            <label class="checkbox-item">
+                                <input type="checkbox" name="termos_uso" required>
+                                <span>Li e concordo com os Termos de Uso e a Política de Privacidade.</span>
+                            </label>
+                        </div>
+
+                        <button type="submit">CADASTRAR</button>
+                    </form>    
+                </div>
+            </div>
+       </div> 
+    </main>
+</body>
+</html>

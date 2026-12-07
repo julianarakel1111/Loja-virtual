@@ -1,0 +1,166 @@
+
+
+body {
+    background-color: #ebeb09;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif; 
+    position: relative;
+    overflow-x: hidden;
+}
+
+main {
+   position: relative;
+    z-index: 1;
+    min-height: 100vh;
+    padding: 32px 16px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.pai {
+    background-color: #000000;
+    color: #ffffff;
+    width: 100%;
+    max-width: 460px;
+    border-radius: 28px;
+    padding: 28px 40px 36px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    box-shadow: 0 12px 30px rgba(0, 0, 0, 0.18);
+}
+
+.imglogo {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-bottom: 14px;
+}
+
+.imglogo img {
+    max-width: 260px;
+    width: 100%;
+    height: auto;
+    max-height: 110px;
+    object-fit: contain;
+}
+
+.divisor {
+    width: 89%;
+    border: none;
+    border-top: 1px solid white;
+    margin-bottom: 10px;
+}
+
+.titcadastro {
+    color: #e8eb00;
+    font-size: 15px;
+    font-weight: 800;
+    letter-spacing: 1px;
+    margin-bottom: 15px;
+    text-align: center;
+}
+
+.filho {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.cadastro {
+    width: 100%;
+    max-width: 400px;
+}
+
+.cadastro form > label {
+    font-size: 15px;
+    color: white;
+    margin-top: 50px;
+}
+
+.Cadastro form > label:first-of-type {
+    margin-top: 0;
+}
+
+/* Inputs brancos com cantos bem arredondados */
+.Cadastro input[type="text"],
+.Cadastro input[type="tel"],
+.Cadastro input[type="email"],
+.Cadastro input[type="password"] {
+    width: 100%;
+    height: 28px;
+    background-color: white;
+    color: black;
+    border: 2px solid #e8eb00;
+    border-radius: 90px;
+    padding: 10px 14px;
+    font-size: 13px;
+    outline: none;
+}
+
+
+.Cadastro input:focus {
+    box-shadow: 0 0 0 2px #e8eb00;
+}
+
+/* Checkboxes e textos de termos */
+.termos {
+    margin-top: 14px;
+    display: flex;
+    flex-direction: column;
+    gap: 3px;
+}
+
+.checkbox-item {
+    display: flex;
+    align-items: flex-start;
+    gap: 8px;
+    font-size: 11px;
+    line-height: 1.35;
+    color: white;
+    cursor: pointer;
+}
+
+.checkbox-item input[type="checkbox"] {
+    width: 13px;
+    height: 13px;
+    margin-top: 1px;
+    flex-shrink: 0;
+    accent-color: #e8eb00;
+    cursor: pointer;
+}
+
+/* Botão amarelo pílula */
+.Cadastro button[type="submit"] {
+    align-self: center;
+    margin-top: 20px;
+    background-color: #e8eb00;
+    color: #000000;
+    border: none;
+    border-radius: 999px;
+    padding: 10px 28px;
+    font-size: 13px;
+    font-weight: 800;
+    letter-spacing: 0.5px;
+    text-transform: uppercase;
+    cursor: pointer;
+    transition: transform 0.15s ease, filter 0.15s ease;
+}
+
+.Cadastro button[type="submit"]:hover {
+    filter: brightness(0.95);
+    transform: translateY(-1px);
+}
+
+/* Responsividade para telas menores */
+@media (max-width: 600px) {
+    .pai {
+        padding: 24px 20px 30px;
+        border-radius: 22px;
+    }
+
+    .Cadastro {
+        max-width: 100%;
+    }
+}
